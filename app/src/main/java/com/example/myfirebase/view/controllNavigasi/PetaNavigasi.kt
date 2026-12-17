@@ -1,14 +1,12 @@
-package com.example.myfirebase.view
+package com.example.myfirebase.view.controllNavigasi
 
 import HomeScreen
 import android.compose.runtime.Composable
 import android.compose.ui.Modifier
 import androidx.navigation.NavHostController
-import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import androidx.navigation.navArgument
 import com.example.myfirebase.view.EntrySiswaScreen
 
 @Composable
