@@ -8,6 +8,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.myfirebase.modeldata.Siswa
 import com.example.myfirebase.repositori.RepositorySiswa
+import com.example.myfirebase.view.route.DestinasiDetail
 import kotlinx.coroutines.launch
 import kotlinx.serialization.InternalSerializationApi
 import java.io.IOException
@@ -46,14 +47,13 @@ RepositorySiswa):ViewModel() {
             }
         }
     }
-}
 
-suspend fun hapusSatuSiswa() {
-    try {
-        repositorySiswa.hapusSatuSiswa(idSiswa)
-        println("Sukses Hapus Data: $idSiswa")
-    } catch (e: Exception) {
-        println("Gagal Hapus Data: ${e.message}")
+    suspend fun hapusSatuSiswa() {
+        try {
+            repositorySiswa.hapusSatuSiswa(idSiswa)
+            println("Sukses Hapus Data: $idSiswa")
+        } catch (e: Exception) {
+            println("Gagal Hapus Data: ${e.message}")
+        }
     }
-}
 }
