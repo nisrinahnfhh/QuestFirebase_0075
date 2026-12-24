@@ -1,8 +1,5 @@
 package com.example.myfirebase.view
 
-import com.example.myfirebase.view.route.DestinasiDetail
-package com.example.myfirebase.view
-
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
